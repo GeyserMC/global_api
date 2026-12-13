@@ -152,9 +152,6 @@ defmodule GlobalApiWeb.Router do
       end
 
       scope "/xbox" do
-        scope "/batch" do
-          post "/gamertag", XboxController, :get_gamertag_batch
-        end
         get "/gamertag/:xuid", XboxController, :get_gamertag_v2
         get "/xuid/:gamertag", XboxController, :get_xuid_v2
       end
